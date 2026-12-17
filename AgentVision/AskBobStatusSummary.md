@@ -60,3 +60,9 @@ Vertical trade owner owns the evaluation of the vertical agent, which includes t
 - Follow the agent evaluation pyramid, implementing the targetted, hierarchical test suites.
 - Minimal requirement: provide L4 level offline evaluation benchmark upstream - This is will serve as the L1 level (tool accountability test) for the master Ask Bob Agent.
 - Best practice: Reuse the data pipeline provided by the platform team; vertical owners own the data adpter, evaluation instrumentation, and judge signal.
+
+
+## Best future opportunity
+
+Cross team alignment on the agent evaluation pyramid. Once aligned, instrument how platform team supports the agent evaluation data pipeline, including:
+1. Write, store, read, update (Note: this is for agent evaluation (trajectory), not the dataset storage for CV models)
